@@ -21,3 +21,19 @@ Generated reproducibly by `prepare_data_and_eda.py`:
 - **Student 1 — Toby**: Penalized linear model (Ridge, Lasso, or ElasticNet Logistic Regression) **AND** Support Vector Machine (SVM).
 - **Student 2 — William**: Two ensemble methods — one Bagging-type model (e.g., Random Forest) **AND** one Boosting-type model (e.g., Gradient Boosting).
 - **Student 3 — Magnus**: ONE Neural Network implemented and trained in **PyTorch** (`neural_network.ipynb`).
+
+## Shared Evaluation Protocol & Metrics
+
+To ensure an equal comparison across all five models in the Group Component, every group member should follow the same validation setup:
+
+- **Training / Validation Data**: Use **only** `Data/development_set.csv` (`24,000` rows). Do **not** use `Data/reporting_set.csv` (`6,000` rows) for training, preprocessing, or hyperparameter tuning.
+- **Agreed-Upon Comparison Metrics** (report 5-fold CV **Mean ± SD**, plus aggregated out-of-fold Confusion Matrix):
+  - **ROC-AUC** *(primary discrimination metric)*
+  - **PR-AUC (Average Precision)** *(minority-class discrimination on imbalanced data)*
+  - **Recall (Sensitivity, Default Class = 1)**
+  - **Precision (Default Class = 1)**
+  - **F1-Score (Default Class = 1)**
+  - **Accuracy**
+  - **Confusion Matrix** *(out-of-fold counts and/or row percentages)*
+
+*(Note: Model-specific diagnostics such as Log-Loss or Specificity may be reported optionally in individual notebooks, but are not required for cross-model comparison since models like uncalibrated SVM do not output probabilities.)*
