@@ -20,7 +20,7 @@ Generated reproducibly by `prepare_data_and_eda.py`:
 
 - **Student 1 — Toby**: Penalized linear model (Ridge, Lasso, or ElasticNet Logistic Regression) **AND** Support Vector Machine (SVM).
 - **Student 2 — William**: Two ensemble methods — one Bagging-type model (e.g., Random Forest) **AND** one Boosting-type model (e.g., Gradient Boosting).
-- **Student 3 — Magnus**: ONE Neural Network implemented and trained in **PyTorch** (`neural_network.ipynb`).
+- **Student 3 — Magnus**: ONE Neural Network implemented and trained in **PyTorch** (`NOTEBOOKS/neural_network.ipynb`).
 
 ## Shared Evaluation Protocol & Metrics
 
