@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "Data"
+DATA_DIR = Path(__file__).resolve().parent / "Data"
 RAW_PATH = DATA_DIR / "UCI_Credit_Card.csv"
 DEV_PATH = DATA_DIR / "development_set.csv"
 REPORTING_PATH = DATA_DIR / "reporting_set.csv"

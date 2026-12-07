@@ -12,17 +12,16 @@
 
 ### Section 1: Software and Platform
 
-| Item | Version used |
-| :--- | :--- |
-| Python | 3.13 |
-| Jupyter | Jupyter notebooks (`.ipynb`), run with `ipykernel` 6.30 |
-| pandas | 2.3 |
-| numpy | 2.3 |
-| scikit-learn | 1.8 |
-| matplotlib | 3.10 |
-| seaborn | 0.13 |
-| PyTorch | 2.x (neural network notebook only) |
-| Operating system | macOS 14 (Sonoma). The notebooks are plain Python and also run on Windows and Linux. |
+Each notebook was run by its author on their own machine, so library versions differ slightly between notebooks (versions as printed in each notebook's output).
+
+| Notebook | Python | scikit-learn | pandas | numpy | Other |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `descriptive_analysis.ipynb`, `random_forest_and_gradient_boosting.ipynb`, `final_reporting_set_evaluation.ipynb` (William) | 3.13.5 | 1.8.0 | 2.3.2 | 2.3.3 | matplotlib 3.10.6, seaborn 0.13.2 |
+| `logistic_regression_and_svm.ipynb` (Toby) | 3.13.11 | 1.9.0 | 3.0.3 | 2.5.1 | matplotlib 3.11.0, seaborn 0.13.2 |
+| `neural_network.ipynb` (Magnus) | 3.12.0 | 1.9.1 | 3.0.6 | 2.5.3 | PyTorch 2.14.1 (CPU), matplotlib 3.11.2, seaborn 0.13.2 |
+
+- **Environment:** Jupyter notebooks (`.ipynb`) run with `ipykernel`. `prepare_data_and_eda.py` is a plain Python script.
+- **Operating system:** macOS 14 (Sonoma) for William's notebooks. The code is plain Python and also runs on Windows and Linux.
 
 No GPU is required. Every notebook sets `random_state` / seeds to `42` and runs top to bottom from either the repository root or `NOTEBOOKS/`.
 
