@@ -1,0 +1,14 @@
+Variable,Code,Label,Count,Share (%),Default rate (%)
+SEX,1,Male,9486,39.52,24.4
+SEX,2,Female,14514,60.48,20.6
+EDUCATION,0,0 (undocumented),12,0.05,0.0
+EDUCATION,1,Graduate,8455,35.23,19.3
+EDUCATION,2,University,11256,46.9,23.8
+EDUCATION,3,High school,3903,16.26,25.0
+EDUCATION,4,Other,97,0.4,6.2
+EDUCATION,5,5 (unknown),235,0.98,6.4
+EDUCATION,6,6 (unknown),42,0.18,16.7
+MARRIAGE,0,0 (undocumented),47,0.2,10.6
+MARRIAGE,1,Married,10892,45.38,23.3
+MARRIAGE,2,Single,12806,53.36,21.0
+MARRIAGE,3,Other,255,1.06,28.2
